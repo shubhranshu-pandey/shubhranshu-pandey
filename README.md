@@ -6,4 +6,4 @@
 <a href="https://github.com/shubhranshu-pandey/Poker-DigiChips">poker-digichips/</a>        TypeScript · Next.js · Redis
 
 <b>$ cat ~/.contact</b>
-<a href="https://www.linkedin.com/in/shubhranshu-pandey21/">linkedin</a>   <a href="mailto:shubhranshu2192@gmail.com">email</a>   <a href="https://github.com/shubhranshu-pandey?tab=repositories">all repositories</a></pre>
+<a href="https://www.linkedin.com/in/shubhranshu-pandey21/">linkedin</a>   <a href="mailto:shubhranshu.pro@gmail.com">email</a>   <a href="https://github.com/shubhranshu-pandey?tab=repositories">all repositories</a></pre>
