@@ -1,71 +1,22 @@
-<h1 align="center">Hi, I'm Shubhranshu Pandey</h1>
-<h3 align="center">Cloud | DevOps | Full Stack Enthusiast | B.Tech CSE @ LPU</h3>
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/cloud-stack.svg" width="100%" alt="Shubhranshu Pandey · Associate Software Engineer · Cloud and DevOps" />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ShubhranshuPandey&label=Profile%20views&color=0e75b6&style=flat" alt="profile-views" />
-  <img src="https://img.shields.io/badge/Cloud-AWS-informational?style=flat&logo=amazonaws&logoColor=white&color=232f3e" />
-  <img src="https://img.shields.io/badge/DevOps-Docker-informational?style=flat&logo=docker&logoColor=white&color=2496ED" />
-  <img src="https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=F7DF1E" />
-</p>
+I’m an **Associate Software Engineer at Mphasis** in Bengaluru. I like the part of software engineering that starts after `git push` — building containers, automating deployments, and figuring out what went wrong from the logs.
 
----
+### Selected projects
 
-### 👨‍💻 About Me
+**[Deployment pipeline ↗](https://github.com/shubhranshu-pandey/devops-intern-final)**  
+GitHub Actions runs a small Python app on every push to `main`. I packaged the app with Docker and wrote a Nomad job to deploy it.
 
-- 🎓 Final-year B.Tech CSE student at **Lovely Professional University**
-- 🌐 Passionate about **Cloud Computing, DevOps, and Full Stack Development**
-- 🛠️ Hands-on with **AWS, Docker, Kubernetes, GitHub Actions, EC2, S3, MongoDB, MySQL**
-- 🧠 Currently exploring **Serverless Architecture**, **CI/CD**, and **K8s**
-- 💡 Learning never stops: Building projects, upskilling, and aiming for **Amazon** ☁️
+**[Serverless QR generator ↗](https://github.com/shubhranshu-pandey/Serverless-QR-Code-generator)**  
+Paste a URL and get a QR code. A Python function on AWS Lambda generates the image and stores it in S3.
 
----
+**[Poker DigiChips ↗](https://github.com/shubhranshu-pandey/Poker-DigiChips)**  
+A poker app with a Next.js frontend, a TypeScript and Express API, and Redis running in Docker Compose.
 
-### 💼 Tech Stack
+### Toolbox
 
-#### 🚀 Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-
-#### 🖥️ Programming & Frameworks
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![Express](https://img.shields.io/badge/Express-000000?logo=express&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?logo=java&logoColor=white)
-
-#### 🛢️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+`Linux` `Bash` `Python` `AWS` `Terraform` `Docker` `Kubernetes` `GitHub Actions`
 
 ---
 
-### 🔥 My Recent Projects
-
-- 🧾 **[Amazon Clone](https://github.com/shubhranshu-pandey/Amazon-Clone)** – Built using HTML, CSS, JavaScript
-- 📦 **[QR Code Generator (Serverless)](https://github.com/shubhranshu-pandey/Serverless-QR-Code-generator)** – Lambda, API Gateway, S3
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shubhranshu-pandey&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shubhranshu-pandey&theme=github-dark&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-### 📫 Let's Connect
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/shubhranshu-pandey21/)
-- 💬 [Email](shubhranshu2192@gmail.com)
-- 🖥️ [GitHub](https://github.com/shubhranshu-pandey)
-
----
-
-> ⚡ “Work Smart Not Hard” — My Mantra to Thrive in Tech!
+[LinkedIn](https://www.linkedin.com/in/shubhranshu-pandey21/) &nbsp; · &nbsp; [Email](mailto:shubhranshu2192@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/shubhranshu-pandey?tab=repositories)
