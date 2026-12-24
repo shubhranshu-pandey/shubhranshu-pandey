@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg" width="100%" alt="whoami — Shubhranshu Pandey, Software Engineer. I work in DevOps, automating builds and deployments on Linux. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=d424e85f" width="100%" alt="whoami — Shubhranshu Pandey, Software Engineer. I like building reliable systems and asking “what if this pod dies?” That curiosity keeps me exploring DevOps, SRE and observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
 
 <pre><b>$ ls ~/projects</b>
 <a href="https://github.com/shubhranshu-pandey/devops-intern-final">deployment-pipeline/</a>    Docker · GitHub Actions · Nomad
