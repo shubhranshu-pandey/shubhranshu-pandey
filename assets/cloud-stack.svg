@@ -1,0 +1,46 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300" role="img" aria-labelledby="title">
+<title id="title">Shubhranshu Pandey · Cloud and DevOps</title>
+<defs>
+  <radialGradient id="sky" cx="80%" cy="47%" r="65%">
+    <stop stop-color="#123451"/><stop offset=".53" stop-color="#0b162a"/><stop offset="1" stop-color="#090f1c"/>
+  </radialGradient>
+  <linearGradient id="edge"><stop stop-color="#51f4ef"/><stop offset="1" stop-color="#9683ff"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#278ea8"/><stop offset=".48" stop-color="#103e66"/><stop offset="1" stop-color="#513f9f"/></linearGradient>
+  <pattern id="grid" width="88" height="44" patternUnits="userSpaceOnUse"><path d="M0 0L88 44M0 44L88 0" stroke="#71cfff" stroke-opacity=".11" fill="none"/></pattern>
+  <linearGradient id="fade"><stop offset=".45" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+  <mask id="mask"><rect width="1080" height="300" fill="url(#fade)"/></mask>
+  <g id="layer" stroke="url(#edge)" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M-117 0v12L0 71l117-59V0" fill="#101c3d"/>
+    <path d="M0-59L117 0 0 59-117 0Z" fill="url(#glass)"/>
+    <path d="M0-47L94 0 0 47-94 0Z" fill="none" opacity=".55"/>
+    <path d="M-97 16l16 8m5 2 5 2" stroke="#75fff1" stroke-width="3"/>
+  </g>
+</defs>
+<style>
+@keyframes float {50% {transform:translateY(-8px)}}
+@keyframes flow {to {stroke-dashoffset:-192}}
+@media (prefers-reduced-motion:no-preference) {
+  .top {animation:float 5s ease-in-out infinite}
+  .data {animation:flow 6s linear infinite}
+}
+</style>
+<rect width="1080" height="300" rx="18" fill="url(#sky)"/>
+<rect width="1080" height="300" rx="18" fill="url(#grid)" mask="url(#mask)"/>
+<g transform="translate(854 150)">
+  <g fill="none" stroke="url(#edge)" stroke-width="2">
+    <path id="routes" d="M-242 118l108-54 0-42 94-47M-215-107l120 60v52l86 43M222-108L138-66v55L30 43M221 110L68 34" opacity=".4"/>
+    <use xlink:href="#routes" class="data" stroke-dasharray="12 180"/>
+  </g>
+  <use xlink:href="#layer" y="54" opacity=".65"/>
+  <use xlink:href="#layer" opacity=".88"/>
+  <g class="top">
+    <use xlink:href="#layer" y="-54"/>
+    <path d="M-49-65l22 16-22 16M-10-33h33" transform="translate(13 -5)" stroke="#bcfffb" fill="none" stroke-width="7" stroke-linejoin="round"/>
+  </g>
+</g>
+<g font-family="Menlo,Consolas,monospace" font-size="20">
+  <text x="52" y="78" fill="#6cf5e1" letter-spacing="3">CLOUD  /  DEVOPS</text>
+  <text x="49" y="159" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="700" letter-spacing="-2" fill="#f2f7ff">Shubhranshu Pandey</text>
+  <text x="52" y="223" fill="#b2c5de" font-size="23"><tspan fill="#6cf5e1">$ </tspan><tspan>Associate Software Engineer</tspan> <tspan fill="#6cf5e1">_</tspan></text>
+</g>
+</svg>
