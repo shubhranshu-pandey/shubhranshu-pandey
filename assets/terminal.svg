@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="336" viewBox="0 0 760 336" role="img" aria-labelledby="title">
+<title id="title">Shubhranshu Pandey's Linux terminal</title>
+<style>
+text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e6edf3 }
+.user {fill:#79e5ae}
+.path {fill:#80bfff}
+.dim {fill:#9daec1}
+.name {font-size:24px;font-weight:bold}
+@keyframes blink {50% {opacity:0}}
+@media (prefers-reduced-motion:no-preference) {#cursor {animation:blink 1.3s steps(1) infinite}}
+</style>
+<rect x=".5" y=".5" width="759" height="335" rx="12" fill="#0b1016" stroke="#303b47"/>
+<g transform="translate(26 0)">
+<text y="39"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ whoami</text>
+<text y="189"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ history | tail -1</text>
+<text y="299"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ </text>
+<text y="81" class="name">Shubhranshu Pandey</text>
+<text y="111" class="user">Software Engineer</text>
+<text y="138" class="dim">I work in DevOps, automating builds and deployments on Linux.</text>
+<text y="221"><tspan class="dim" xml:space="preserve">01  </tspan>Associate Software Engineer at Mphasis</text>
+<text y="247" xml:space="preserve" class="dim">    DevOps Engineer · Nov 2026 – present</text>
+<rect id="cursor" x="203" y="285" width="9" height="17" fill="#79e5ae"/>
+</g>
+</svg>
