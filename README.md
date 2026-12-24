@@ -1,22 +1,9 @@
-<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/cloud-stack.svg" width="100%" alt="Shubhranshu Pandey · Associate Software Engineer · Cloud and DevOps" />
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg" width="100%" alt="whoami — Shubhranshu Pandey, Software Engineer. I work in DevOps, automating builds and deployments on Linux. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
 
-I’m an **Associate Software Engineer at Mphasis** in Bengaluru. I like the part of software engineering that starts after `git push` — building containers, automating deployments, and figuring out what went wrong from the logs.
+<pre><b>$ ls ~/projects</b>
+<a href="https://github.com/shubhranshu-pandey/devops-intern-final">deployment-pipeline/</a>    Docker · GitHub Actions · Nomad
+<a href="https://github.com/shubhranshu-pandey/Serverless-QR-Code-generator">serverless-qr/</a>          Python · AWS Lambda · S3
+<a href="https://github.com/shubhranshu-pandey/Poker-DigiChips">poker-digichips/</a>        TypeScript · Next.js · Redis
 
-### Selected projects
-
-**[Deployment pipeline ↗](https://github.com/shubhranshu-pandey/devops-intern-final)**  
-GitHub Actions runs a small Python app on every push to `main`. I packaged the app with Docker and wrote a Nomad job to deploy it.
-
-**[Serverless QR generator ↗](https://github.com/shubhranshu-pandey/Serverless-QR-Code-generator)**  
-Paste a URL and get a QR code. A Python function on AWS Lambda generates the image and stores it in S3.
-
-**[Poker DigiChips ↗](https://github.com/shubhranshu-pandey/Poker-DigiChips)**  
-A poker app with a Next.js frontend, a TypeScript and Express API, and Redis running in Docker Compose.
-
-### Toolbox
-
-`Linux` `Bash` `Python` `AWS` `Terraform` `Docker` `Kubernetes` `GitHub Actions`
-
----
-
-[LinkedIn](https://www.linkedin.com/in/shubhranshu-pandey21/) &nbsp; · &nbsp; [Email](mailto:shubhranshu2192@gmail.com) &nbsp; · &nbsp; [All repositories](https://github.com/shubhranshu-pandey?tab=repositories)
+<b>$ cat ~/.contact</b>
+<a href="https://www.linkedin.com/in/shubhranshu-pandey21/">linkedin</a>   <a href="mailto:shubhranshu2192@gmail.com">email</a>   <a href="https://github.com/shubhranshu-pandey?tab=repositories">all repositories</a></pre>
