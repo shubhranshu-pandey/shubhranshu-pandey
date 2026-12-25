@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="361" viewBox="0 0 760 361" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="393" viewBox="0 0 760 393" role="img" aria-labelledby="title">
 <title id="title">Shubhranshu Pandey's Linux terminal</title>
 <style>
 text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e6edf3 }
 .user {fill:#79e5ae}
-.path {fill:#80bfff}
+.path,.amber {fill:#ffbc72}
+.bar {font-size:13px}
+@keyframes link {50% {opacity:.25}}
+@keyframes flick {0%,65%,100% {transform:rotate(0deg)} 80% {transform:rotate(14deg)}}
+@media (prefers-reduced-motion:no-preference){
+  #tail {animation:flick 3.6s ease-in-out infinite;transform-origin:33px 13px}
+  .led {animation:link 1.5s steps(2) infinite}
+}
 .dim {fill:#9daec1}
 .name {font-size:24px;font-weight:bold}
 @keyframes blink {50% {opacity:0}}
 @media (prefers-reduced-motion:no-preference) {#cursor {animation:blink 1.3s steps(1) infinite}}
 </style>
-<rect x=".5" y=".5" width="759" height="360" rx="12" fill="#0b1016" stroke="#303b47"/>
+<rect x=".5" y=".5" width="759" height="392" rx="12" fill="#0b1016" stroke="#303b47"/>
 <g transform="translate(26 0)">
-<text y="39"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ whoami</text>
-<text y="214"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ history | tail -1</text>
-<text y="324"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ </text>
+<text y="39"><tspan class="user">shubhranshu@tabby</tspan>:<tspan class="path">~</tspan>$ whoami</text>
+<text y="214"><tspan class="user">shubhranshu@tabby</tspan>:<tspan class="path">~</tspan>$ history | tail -1</text>
+<text y="324"><tspan class="user">shubhranshu@tabby</tspan>:<tspan class="path">~</tspan>$ </text>
 <text y="81" class="name">Shubhranshu Pandey</text>
 <text y="111" class="user">Software Engineer</text>
 <text y="138" class="dim">I automate five-minute tasks. Sometimes it only takes an hour.</text>
@@ -22,4 +29,40 @@ text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e
 <text y="272" xml:space="preserve" class="dim">    DevOps Engineer · Nov 2026 – present</text>
 <rect id="cursor" x="203" y="310" width="9" height="17" fill="#79e5ae"/>
 </g>
+<!-- The warmest seat in the house -->
+<g transform="translate(566 190) scale(4)" shape-rendering="crispEdges">
+  <g id="tail" fill="none" stroke-width="3">
+    <path d="M31 14H36V10H38V5H36V3H33" stroke="#ef935b"/>
+    <path d="M38 9V7M36 4V3H35" stroke="#b95833"/>
+    <path d="M35 3H32" stroke="#ffdb9f"/>
+  </g>
+  <path fill="#e58349" d="M13 16V9H17V7H27V8H30V10H32V13H34V16Z"/>
+  <path fill="#ffbc72" d="M15 14V9H17V7H27V8H30V10H31V13H28V14Z"/>
+  <path fill="#d57440" d="M19 7h2v4h-2zM23 7h2v3h-2zM27 8h2v3h-2z"/>
+  <path fill="#ffbc72" d="M3 13V1H5V3H7V5H13V3H15V1H17V13H15V15H5V13Z"/>
+  <path fill="#d57440" d="M4 4h1v1h1v1H4ZM16 4h-1v1h-1v1h2ZM8 5h1v2H8ZM11 5h1v2h-1Z"/>
+  <path fill="#ffdfaa" d="M5 12h10v2h-2v1H7v-1H5Z"/>
+  <path fill="#101c2c" d="M2 8H18V10H17V12H16V13H12V12H11V10H9V12H8V13H4V12H3V10H2ZM9 13h2v1H9Z"/>
+  <path fill="#23505b" d="M4 9h4v3H4ZM12 9h4v3h-4Z"/>
+  <path fill="#79e5ae" d="M5 9h1v2H5ZM13 9h1v2h-1Z"/>
+  <g transform="translate(0 16)">
+    <rect width="36" height="5" fill="#304259"/><rect x="1" y="1" width="34" height="3" fill="#142332"/>
+    <path stroke="#536980" stroke-dasharray="1 1" stroke-width="2" d="M2 2.5H20"/>
+    <rect x="27" y="2" width="2" height="1" fill="#ffbc72"/>
+    <rect x="31" y="2" width="2" height="1" fill="#79e5ae" class="led" style="animation-delay:-0s"/>
+  </g><g transform="translate(0 22)">
+    <rect width="36" height="5" fill="#304259"/><rect x="1" y="1" width="34" height="3" fill="#142332"/>
+    <path stroke="#536980" stroke-dasharray="1 1" stroke-width="2" d="M2 2.5H20"/>
+    <rect x="27" y="2" width="2" height="1" fill="#ffbc72"/>
+    <rect x="31" y="2" width="2" height="1" fill="#79e5ae" class="led" style="animation-delay:-0.7s"/>
+  </g>
+  <path fill="#ffbc72" d="M6 14h4v4H6ZM14 14h4v4h-4ZM26 14h5v2h-5Z"/>
+  <path fill="#ffdfaa" d="M6 17h4v2H6ZM14 17h4v2h-4Z"/>
+</g>
+<path fill="#14212c" d="M1 351H759V381Q759 392 748 392H12Q1 392 1 381Z"/>
+<rect x="16" y="359" width="94" height="25" rx="4" fill="#ffbc72"/>
+<text x="26" y="376" class="bar" style="fill:#0b1016;font-weight:bold">0: bash *</text>
+<text x="128" y="376" class="bar dim" xml:space="preserve">1: logs    2: htop</text>
+<text x="552" y="376" class="bar amber">lives 9/9</text>
+<path stroke="#ffbc72" stroke-dasharray="7 4" stroke-width="11" d="M639 371H735"/>
 </svg>

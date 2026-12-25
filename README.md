@@ -1,9 +1,9 @@
-<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=linux-stack-1" width="100%" alt="whoami — Shubhranshu Pandey, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=tabby-1" width="100%" alt="Linux terminal with an orange tabby perched on a server rack. whoami — Shubhranshu Pandey, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
 
 <table>
 <tr>
 <td width="75%">
-<pre><b>$ cat ~/.stack</b>
+<pre><b>tabby:~$ cat ~/.stack</b>
 
 Cloud     AWS (EC2, Lambda, S3) · Terraform
 DevOps    Linux · Docker · GitHub Actions · Nomad
@@ -17,5 +17,5 @@ Mobile    Dart · Flutter</pre>
 </tr>
 </table>
 
-<pre><b>$ cat ~/.contact</b>
+<pre><b>tabby:~$ cat ~/.contact</b>
 <a href="https://www.linkedin.com/in/shubhranshu-pandey21/">linkedin</a>   <a href="mailto:shubhranshu.pro@gmail.com">email</a>   <a href="https://github.com/shubhranshu-pandey?tab=repositories">all repositories</a></pre>
