@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=zsh-01" width="100%" alt="shubh@linux · zsh. whoami — SHUBHRANSHU PANDEY, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026. The last prompt types a command, erases it and types Oops." />
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/4243e79478b3aeac09cc34c4764eb1a205ea2b98/assets/terminal.svg" width="100%" alt="shubh@linux · zsh. whoami — SHUBHRANSHU PANDEY, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026. The last prompt types a command, erases it and types Oops." />
 
 <table>
 <tr>
