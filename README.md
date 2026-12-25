@@ -1,12 +1,12 @@
-<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=tabby-2" width="100%" alt="Linux terminal. whoami — Shubhranshu Pandey, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
+<img src="https://raw.githubusercontent.com/shubhranshu-pandey/shubhranshu-pandey/main/assets/terminal.svg?v=linux-cloud-3" width="100%" alt="Linux terminal. whoami — Shubhranshu Pandey, Software Engineer. I automate five-minute tasks. Sometimes it only takes an hour. I’m into DevOps and learning how SRE teams use observability. History — Associate Software Engineer at Mphasis, working as a DevOps Engineer since November 2026." />
 
 <table>
 <tr>
 <td width="70%" valign="middle">
-<pre><b>tabby:~$ cat ~/.stack</b>
+<pre><b>$ cat ~/.stack</b>
 
-Cloud       AWS (EC2, Lambda, S3) · Terraform
-DevOps      Linux · Docker · Kubernetes
+Cloud       AWS (EC2, Lambda, S3) · Azure · Oracle Cloud
+DevOps      Linux · Docker · Kubernetes · Terraform
 CI/CD       GitHub Actions · SonarQube
 Monitoring  Prometheus · Grafana · Loki
 Code        Bash · Python · JavaScript · TypeScript
@@ -17,5 +17,5 @@ Data        PostgreSQL · SQLite · MongoDB · Redis</pre>
 </tr>
 </table>
 
-<pre><b>tabby:~$ cat ~/.contact</b>
+<pre><b>$ cat ~/.contact</b>
 <a href="https://www.linkedin.com/in/shubhranshu-pandey21/">linkedin</a>   <a href="mailto:shubhranshu.pro@gmail.com">email</a>   <a href="https://github.com/shubhranshu-pandey?tab=repositories">all repositories</a></pre>
