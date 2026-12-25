@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="361" viewBox="0 0 760 361" role="img" aria-labelledby="title">
-<title id="title">Shubhranshu Pandey's Linux terminal</title>
+<title id="title">SHUBHRANSHU PANDEY's zsh terminal</title>
 <style>
 text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e6edf3 }
 .user {fill:#79e5ae}
@@ -7,19 +7,42 @@ text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e
 .dim {fill:#9daec1}
 .name {font-size:24px;font-weight:bold}
 @keyframes blink {50% {opacity:0}}
-@media (prefers-reduced-motion:no-preference) {#cursor {animation:blink 1.3s steps(1) infinite}}
+#command {opacity:0}
+@keyframes type {
+  0%,5% {transform:translateX(0); animation-timing-function:steps(32,end)}
+  33%,44% {transform:translateX(307.2px); animation-timing-function:steps(32,end)}
+  60%,65% {transform:translateX(0); animation-timing-function:steps(4,end)}
+  71%,94% {transform:translateX(38.4px); animation-timing-function:steps(4,end)}
+  100% {transform:translateX(0)}
+}
+@keyframes command {0% {opacity:1} 62% {opacity:0}}
+@keyframes oops {0% {opacity:0} 62% {opacity:1}}
+@media (prefers-reduced-motion:no-preference) {
+  #cursor {animation:blink 1.1s steps(1) infinite}
+  #reveal {animation:type 10s linear infinite}
+  #command {animation:command 10s steps(1) infinite}
+  #oops {animation:oops 10s steps(1) infinite}
+}
 </style>
 <rect x=".5" y=".5" width="759" height="360" rx="12" fill="#0b1016" stroke="#303b47"/>
 <g transform="translate(26 0)">
-<text y="39"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ whoami</text>
-<text y="214"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ history | tail -1</text>
-<text y="324"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ </text>
-<text y="81" class="name">Shubhranshu Pandey</text>
+<text x="706" y="39" text-anchor="end" class="dim" style="font-size:14px">zsh</text>
+<text y="39"><tspan class="user">shubh@linux</tspan> <tspan class="path">~</tspan> % whoami</text>
+<text y="214"><tspan class="user">shubh@linux</tspan> <tspan class="path">~</tspan> % history | tail -1</text>
+<text y="324"><tspan class="user">shubh@linux</tspan> <tspan class="path">~</tspan> % </text>
+<text y="81" class="name">SHUBHRANSHU PANDEY</text>
 <text y="111" class="user">Software Engineer</text>
 <text y="138" class="dim">I automate five-minute tasks. Sometimes it only takes an hour.</text>
 <text y="163" class="dim">I’m into DevOps and learning how SRE teams use observability.</text>
 <text y="246"><tspan class="dim" xml:space="preserve">01  </tspan>Associate Software Engineer at Mphasis</text>
 <text y="272" xml:space="preserve" class="dim">    DevOps Engineer · Nov 2026 – present</text>
-<rect id="cursor" x="203" y="310" width="9" height="17" fill="#79e5ae"/>
+<g transform="translate(154 324)">
+  <text id="command" y="0" textLength="307.2" lengthAdjust="spacingAndGlyphs">sudo rm -rf --no-preserve-root /</text>
+  <text id="oops" y="0" textLength="38.4" lengthAdjust="spacingAndGlyphs">Oops</text>
+  <g id="reveal">
+    <rect width="324" y="-18" height="25" fill="#0b1016"/>
+    <rect id="cursor" y="-14" width="9" height="17" fill="#79e5ae"/>
+  </g>
+</g>
 </g>
 </svg>
