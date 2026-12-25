@@ -16,8 +16,8 @@ text { font: 16px 'SFMono-Regular',Consolas,'Liberation Mono',monospace; fill:#e
 <text y="324"><tspan class="user">shubhranshu@linux</tspan>:<tspan class="path">~</tspan>$ </text>
 <text y="81" class="name">Shubhranshu Pandey</text>
 <text y="111" class="user">Software Engineer</text>
-<text y="138" class="dim">I like building reliable systems and asking “what if this pod dies?”</text>
-<text y="163" class="dim">That curiosity keeps me exploring DevOps, SRE and observability.</text>
+<text y="138" class="dim">I automate five-minute tasks. Sometimes it only takes an hour.</text>
+<text y="163" class="dim">I’m into DevOps and learning how SRE teams use observability.</text>
 <text y="246"><tspan class="dim" xml:space="preserve">01  </tspan>Associate Software Engineer at Mphasis</text>
 <text y="272" xml:space="preserve" class="dim">    DevOps Engineer · Nov 2026 – present</text>
 <rect id="cursor" x="203" y="310" width="9" height="17" fill="#79e5ae"/>
